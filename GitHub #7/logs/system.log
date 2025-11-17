@@ -1,0 +1,8 @@
+2025-11-15T07:58:01 INFO sshd User root failed login from 203.0.113.45
+2025-11-15T07:58:10 INFO sshd User root failed login from 203.0.113.45
+2025-11-15T07:58:20 INFO sshd User root failed login from 203.0.113.45
+2025-11-15T07:58:30 INFO sshd User root failed login from 203.0.113.45
+2025-11-15T07:58:40 INFO sshd User root failed login from 203.0.113.45
+2025-11-15T09:05:12 INFO app User alice logged in from 192.0.2.10
+2025-11-15T22:15:00 INFO app User bob logged in from 198.51.100.22
+2025-11-15T22:16:00 INFO sshd Connection from 198.51.100.22[2025-11-17 17:01:28] ALERTA [SQLI_DETECT] - Intento de SQL Injection detectado | Paquete: SELECT * FROM users

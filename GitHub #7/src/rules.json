@@ -1,0 +1,17 @@
+[
+  {
+    "id": "SQLI_DETECT",
+    "pattern": "select",
+    "description": "Intento de SQL Injection detectado"
+  },
+  {
+    "id": "XSS_DETECT",
+    "pattern": "<script>",
+    "description": "Intento de XSS detectado"
+  },
+  {
+    "id": "NMAP_SCAN",
+    "pattern": "nmap",
+    "description": "Posible escaneo con Nmap detectado"
+  }
+]
